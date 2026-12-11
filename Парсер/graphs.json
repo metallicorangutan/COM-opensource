@@ -1,0 +1,6 @@
+[
+  {"name": "Давление1",    "color": "#00ffff", "unit":"Pa"},
+  {"name": "Давление2", "color": "#ffff00", "unit":"Pa"},
+  {"name": "Давление3",      "color": "#00ff00", "unit":"Pa"},
+  {"name": "Температура", "color": "#ff00ff", "unit":"C"}
+ ]
